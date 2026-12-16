@@ -866,7 +866,7 @@ dialog.lb::backdrop{background:rgba(42,36,32,.72)}
     setMenu(false);
     if (target) {
       e.preventDefault();
-      requestAnimationFrame(function () {
+      setTimeout(function () {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         history.replaceState(null, '', '#' + id);
       });
